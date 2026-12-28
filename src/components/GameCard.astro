@@ -1,5 +1,6 @@
 ---
 import StatusBadge from "./StatusBadge.astro";
+import SupremAppBadge from "./SupremAppBadge.astro";
 import { gameUrl, type Game } from "../lib/games";
 import { formatMonthYear } from "../lib/format";
 
@@ -31,16 +32,7 @@ const meta = [formatMonthYear(date), engine, platforms.join(", ")].join(" \u00b7
         ]}
         loading="lazy"
       />
-      {
-        supremapp && (
-          <img
-            src="/images/games/suprem-app.png"
-            alt="SupremApp logo"
-            class="absolute right-2 top-2 h-20 w-20 object-contain"
-            loading="lazy"
-          />
-        )
-      }
+      {supremapp && <SupremAppBadge />}
     </div>
 
     <div class="flex flex-1 flex-col gap-3 p-5">
