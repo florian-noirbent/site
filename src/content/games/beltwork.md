@@ -3,13 +3,14 @@ title: "Beltwork"
 description: "Cozy, idle-friendly automation and trade game in the asteroid belt. Mine asteroids, run your station's factories, and trade in a shared player economy at your own pace."
 cardImage: /images/games/beltwork/cover.webp
 date: 2026-02-13
-status: unreleased
+status: released
 platforms:
   - Web
 engine: React + Fastify (TypeScript)
 genre: Cozy automation / idle
-releaseNote: In development.
+releaseNote: Web release.
 links:
+  play: https://beltwork.nofl.uk
   source: https://github.com/florian-noirbent/beltwork
 ---
 
