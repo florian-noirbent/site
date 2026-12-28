@@ -1,6 +1,6 @@
 ---
 title: Duoz
-description: "2D infinite runner where you control two little rocket robots at once, side by side."
+description: "Fast-paced arcade game that puts your coordination and reflexes to the test: control two flying robots simultaneously, one with each side of the screen."
 cardImage: /images/games/duoz-card.jpg
 date: 2015-03-01
 status: unreleased
@@ -8,19 +8,23 @@ platforms:
   - Android
   - iOS
 engine: Unity
-genre: 2D Infinite Runner
+genre: Vertical Scrolling Arcade
 releaseNote: Built for Android and iOS, never released.
 supremapp: true
 ---
 
 ## Overview
 
-Two robots, one player.
+Duoz is a vertical scrolling arcade game built around the challenge of controlling two characters simultaneously. Set in a colorful science-fiction universe, the game follows a pair of flying robots navigating an endless succession of obstacles.
 
-Duoz is a 2D infinite runner where you control two characters at the same time, side by side. The challenge is splitting your attention: you have to keep an eye on both of them, all the way through the run.
+Each half of the screen controls one robot independently. Holding a finger moves the corresponding robot outward, while releasing it brings it back toward the center. Players must coordinate both movements to navigate increasingly complex combinations of fixed and moving obstacles. One mistake on either side ends the run.
 
-The two heroes are round, rocket-powered robots with very different personalities: one wide-eyed, the other thoroughly unimpressed. They fly over an industrial desert planet under a red sky.
+The core challenge lies in dividing attention between two independent trajectories while maintaining precise control over both.
 
-## Background
+## Features
 
-Duoz was made in Unity in 2015 for Android and iOS, as part of SupremApp, the mobile game studio I co-founded. It was never released.
+- Two robots steered independently, one per side of the screen
+- Fixed and moving obstacles, with progressive difficulty
+- Collectible coins
+- Multiple unlockable character pairs
+- Online leaderboards
