@@ -10,7 +10,9 @@ export default defineConfig({
     // Contact moved into the About page.
     '/contact': '/about#contact',
     // Set was renamed Karioka.
-    '/games/set': '/games/karioka'
+    '/games/set': '/games/karioka',
+    // Rabbit jump was renamed Jumper.
+    '/games/rabbit-jump': '/games/jumper'
   },
   vite: {
     plugins: [tailwindcss()]

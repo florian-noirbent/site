@@ -1,2 +1,3 @@
 # Trailing-slash forms, which the redirects in astro.config.mjs do not cover on Cloudflare.
 /games/set/ /games/karioka/ 301
+/games/rabbit-jump/ /games/jumper/ 301
