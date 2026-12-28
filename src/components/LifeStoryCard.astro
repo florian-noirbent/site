@@ -1,0 +1,28 @@
+---
+import { LIFE_STORY } from "../config/site";
+---
+
+<section class="card grid sm:grid-cols-[2fr_3fr]" aria-labelledby="life-story-title">
+  <div class="flex items-center justify-center bg-white">
+    <img
+      src={LIFE_STORY.image}
+      alt="Printed Life Story books with family photo covers, one open on a chapter about a childhood home"
+      width="1000"
+      height="1000"
+      class="aspect-square w-full object-cover"
+      loading="lazy"
+    />
+  </div>
+
+  <div class="flex flex-col items-start justify-center gap-4 border-t border-slate-200/80 p-6 sm:border-l sm:border-t-0 sm:p-8 dark:border-slate-800">
+    <p class="eyebrow">Beyond games</p>
+    <h2 id="life-story-title" class="flex items-center gap-2.5 text-2xl font-bold">
+      <img src={LIFE_STORY.logo} alt="" width="28" height="28" class="h-7 w-7 dark:invert" />
+      {LIFE_STORY.name}
+    </h2>
+    <p class="max-w-2xl text-slate-700 dark:text-slate-300">
+      I am also the founder of Life Story AI, which helps people write their own story or a parent's. You answer one question a week, by voice or text. Lisa, our AI biographer, asks follow-up questions and turns the answers into chapters you can edit, and you receive a printed book with your photos.
+    </p>
+    <a class="button-primary mt-2" href={LIFE_STORY.url} target="_blank" rel="noopener">Discover Life Story</a>
+  </div>
+</section>

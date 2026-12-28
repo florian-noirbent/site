@@ -1,6 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { CONTACT_LINKS, SITE } from "../config/site";
+import { CONTACT_LINKS, LIFE_STORY, SITE } from "../config/site";
 ---
 
 <BaseLayout title="About | Florian Noirbent" description="About Florian Noirbent, also known as Titan: background, skills, experience and how to get in touch.">
@@ -12,6 +12,9 @@ import { CONTACT_LINKS, SITE } from "../config/site";
       </p>
       <p class="mt-4 max-w-3xl text-slate-700 dark:text-slate-300">
         Besides indie game dev and tooling, I am a French senior software engineer working mainly on distributed backend systems across various industries.
+      </p>
+      <p class="mt-4 max-w-3xl text-slate-700 dark:text-slate-300">
+        I am also the founder of <a class="text-cyan-700 hover:underline dark:text-cyan-300" href={LIFE_STORY.url} target="_blank" rel="noopener">{LIFE_STORY.name}</a>, an AI biographer that helps people write their life story and hold it as a printed book.
       </p>
     </div>
     <img

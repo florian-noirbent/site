@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import GameGrid from "../components/GameGrid.astro";
+import LifeStoryCard from "../components/LifeStoryCard.astro";
 import PostGrid from "../components/PostGrid.astro";
 import SectionHeading from "../components/SectionHeading.astro";
 import StatusBadge from "../components/StatusBadge.astro";
@@ -163,5 +164,7 @@ const introLinks = CONTACT_LINKS.filter((link) => link.intro);
         </section>
       )
     }
+
+    <LifeStoryCard />
   </div>
 </BaseLayout>

@@ -22,6 +22,17 @@ export const SITE = {
   locale: "en-US"
 } as const;
 
+/** Life Story AI, the company I founded. Linked from the header, home and About. */
+export const LIFE_STORY = {
+  label: "Life Story",
+  name: "Life Story AI",
+  /** Tagged so visits from this site are attributed to it. */
+  url: "https://life-story.ai/?utm_source=portfolio",
+  /** Black on transparent; inverted in the dark theme. */
+  logo: "/images/life-story-logo.png",
+  image: "/images/life-story-books.webp"
+} as const;
+
 /** Header navigation. The logo links home; contact lives on About and in the footer. */
 export const NAV_LINKS = [
   { href: "/games", label: "Games" },
