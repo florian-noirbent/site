@@ -3,13 +3,14 @@ title: "Beltwork"
 description: "Run a trading station in the asteroid belt. Send out mining rigs, turn ore into parts and sell them to Mars and the Moon, a few minutes at a time, while the station works on without you."
 cardImage: /images/games/beltwork/cover.webp
 date: 2026-02-13
-status: unreleased
+status: released
 platforms:
   - Web
 engine: React + Fastify (TypeScript)
 genre: Economy and automation, persistent online
-releaseNote: Playable from the source code today. The public server is not open yet.
+releaseNote: Web release.
 links:
+  play: https://beltwork.nofl.uk
   source: https://github.com/florian-noirbent/beltwork
 ---
 
