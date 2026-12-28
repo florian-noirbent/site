@@ -2,6 +2,7 @@
 title: "Hop Boy: Our First Mobile Game and Its Procedural Level Generator"
 description: "Hop Boy, the first mobile game from SupremApp, is out on Android and iOS. Here is how its infinite tower is assembled from tagged, rule-driven modules."
 date: 2016-08-04
+cardImage: /images/games/hopboy-card.jpg
 type: devlog
 tags:
   - "Hopboy"
