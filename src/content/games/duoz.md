@@ -1,7 +1,7 @@
 ---
 title: Duoz
-description: 2D infinite runner controlling two characters side by side.
-cardImage: /images/games/duoz-placeholder.svg
+description: "2D infinite runner where you control two little rocket robots at once, side by side."
+cardImage: /images/games/duoz-card.jpg
 date: 2015-03-01
 status: unreleased
 platforms:
@@ -9,14 +9,18 @@ platforms:
   - iOS
 engine: Unity
 genre: 2D Infinite Runner
-releaseNote: Android/iOS release.
+releaseNote: Built for Android and iOS, never released.
 supremapp: true
 ---
 
 ## Overview
 
-Duoz is part of Titan's legacy game portfolio. This page is a minimal placeholder that captures the core concept, platform target, and release state.
+Two robots, one player.
 
-## Notes
+Duoz is a 2D infinite runner where you control two characters at the same time, side by side. The challenge is splitting your attention: you have to keep an eye on both of them, all the way through the run.
 
-More technical breakdown coming soon.
+The two heroes are round, rocket-powered robots with very different personalities: one wide-eyed, the other thoroughly unimpressed. They fly over an industrial desert planet under a red sky.
+
+## Background
+
+Duoz was made in Unity in 2015 for Android and iOS, as part of SupremApp, the mobile game studio I co-founded. It was never released.
