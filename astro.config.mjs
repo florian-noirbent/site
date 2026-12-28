@@ -6,9 +6,11 @@ import tailwindcss from '@tailwindcss/vite';
 export default defineConfig({
   site: 'https://florian-noirbent.nofl.uk',
   output: 'static',
-  // Contact moved into the About page.
   redirects: {
-    '/contact': '/about#contact'
+    // Contact moved into the About page.
+    '/contact': '/about#contact',
+    // Set was renamed Karioka.
+    '/games/set': '/games/karioka'
   },
   vite: {
     plugins: [tailwindcss()]
