@@ -1,15 +1,14 @@
-﻿---
+---
 title: "Gravity Skate"
-description: "Gravity-shifting skate runner with obstacle timing and momentum control."
-cardImage: /images/games/gravity-skate/card.webp
+description: "Infinite skateboarding runner around a tiny planet: jump the fire hydrants, float under the flying saucers, and grab the gold coins."
+cardImage: /images/games/gravity-skate-card.jpg
 date: 2016-06-01
 status: released
 platforms:
   - iOS
   - Android
 engine: Unity
-genre: Casual
-cardStyle: icon
+genre: One-Touch Infinite Runner
 releaseNote: iOS/Android release (PGYER archive).
 accessUrl: https://www.pgyer.com/ipa/ipa/fr.supremapp.gravityskate
 accessLabel: Access game archive
@@ -18,12 +17,19 @@ supremapp: true
 
 ## Overview
 
-Skate around the world and avoid obstacles with gravity!
-Tap the screen to jump, keep pressing to stay in the air !
-Gravity Skate is an infinite runner: the goal is the avoid the obstacles, the fire hydrands on the ground and the flying saucers in the air.
-Survive for as long as possible while avoiding obstacles and collecting gold coins to boost your score !
-Get ready to gravitate around the earth ! Ready to be the best ?
-Tu trouveras Ã©galement en PJ les screens iPhone pour la page AppStore de Gravity Skate. Tu as juste Ã  effectuer la mÃªme chose pour les screens iPad, je nâ€™es pas la derniÃ¨re version sans les boutons, donc je peux pas le faire.
+Gravity Skate is an infinite runner that wraps around a tiny planet. Your skater rides nonstop around the globe, past a ring of skyscrapers, while gravity keeps pulling them back to the pavement.
+
+Everything is controlled with one finger: tap to jump, and keep pressing to stay in the air longer. The trick is choosing the right height. Fire hydrants block the way on the ground, and flying saucers patrol the sky, so a jump that clears one can send you straight into the other.
+
+Survive for as long as you can, and collect gold coins to boost your score. Ready to go into orbit?
+
+## Features
+
+- One-touch controls: tap to jump, hold to stay in the air
+- A circular world that you skate around endlessly
+- Obstacles on the ground and in the air
+- Gold coins that boost your score
+- Distance tracking, with your best run to beat
 
 ## Media
 
@@ -78,7 +84,3 @@ Tu trouveras Ã©galement en PJ les screens iPhone pour la page AppStore de Grav
     </button>
   </div>
 </div>
-
-
-
-

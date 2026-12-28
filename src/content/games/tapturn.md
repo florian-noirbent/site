@@ -1,15 +1,14 @@
-﻿---
+---
 title: "TapTurn"
-description: "High-speed one-tap turning arcade game with narrow timing windows."
-cardImage: /images/games/tapturn/card.webp
+description: "Breathless one-touch arcade game: tap to turn your arrow, slip through the green gaps, and chain combos without crashing."
+cardImage: /images/games/tapturn-card.jpg
 date: 2016-03-01
 status: released
 platforms:
   - iOS
   - Android
 engine: Unity
-genre: Casual
-cardStyle: icon
+genre: One-Touch Arcade
 releaseNote: iOS/Android release (PGYER archive).
 accessUrl: https://www.pgyer.com/ipa/ipa/fr.supremapp.tapturn
 accessLabel: Access game archive
@@ -18,11 +17,19 @@ supremapp: true
 
 ## Overview
 
-Un jeu d'arcade au rythme effrÃ©nÃ© Ã  couper le souffle !
-Tapez l'Ã©cran pour tourner et traverser les barres vertes. Enchainez les combos pour marquer un maximum de points mais Ã©vitez le crash !
-Ramassez un maximum de trÃ©sors sur votre chemin.
-D'innombrables personnages Ã  dÃ©bloquer !
-RÃ©ussirez-vous Ã  battre le record de vos amis ?
+TapTurn is a one-touch arcade game with a frantic pace. Your arrow never stops moving: tap the screen to make it turn, and steer its curved path toward the next bar.
+
+Each bar has a green section, and that is the only way through. Hit it to break the bar and score, miss it and you crash. Chaining clean passes builds combos, which is where the big scores come from.
+
+Treasures are scattered along the way, often right where the line gets risky. Can you beat your friends' record?
+
+## Features
+
+- One-touch controls: tap to turn
+- Combos for chaining passes through the green sections
+- Treasures to collect along the way
+- Countless characters to unlock
+- High scores to challenge your friends
 
 ## Media
 
@@ -69,7 +76,3 @@ RÃ©ussirez-vous Ã  battre le record de vos amis ?
     </button>
   </div>
 </div>
-
-
-
-

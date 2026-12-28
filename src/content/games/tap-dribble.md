@@ -1,7 +1,7 @@
 ﻿---
 title: "Tap Dribble"
 description: "Rhythm dribbling challenge combining timing, dodging, and score chaining."
-cardImage: /images/games/tap-dribble/card.webp
+cardImage: /images/games/tap-dribble-card.jpg
 date: 2015-09-20
 status: released
 platforms:
@@ -9,7 +9,6 @@ platforms:
   - Android
 engine: Unity
 genre: Casual
-cardStyle: icon
 releaseNote: iOS/Android release (PGYER archive).
 accessUrl: https://www.pgyer.com/ipa/ipa/fr.supremapp.tapdribble
 accessLabel: Access game archive
