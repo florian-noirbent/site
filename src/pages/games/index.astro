@@ -1,9 +1,9 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import GameGrid from "../../components/GameGrid.astro";
-import { getGames, groupGames } from "../../lib/games";
+import { getListedGames, groupGames } from "../../lib/games";
 
-const groups = groupGames(await getGames());
+const groups = groupGames(await getListedGames());
 ---
 
 <BaseLayout persona="handle" title="Games | Titan" description="Game projects shipped and prototyped by Titan (Florian Noirbent).">

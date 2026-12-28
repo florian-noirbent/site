@@ -14,6 +14,7 @@ releaseNote: iOS/Android release (PGYER archive).
 accessUrl: https://www.pgyer.com/ipa/ipa/fr.supremapp.pushpush
 accessLabel: Access game archive
 supremapp: true
+unlisted: true
 ---
 
 ## Overview

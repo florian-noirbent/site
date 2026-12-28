@@ -7,12 +7,13 @@ import PostGrid from "../components/PostGrid.astro";
 import SectionHeading from "../components/SectionHeading.astro";
 import StatusBadge from "../components/StatusBadge.astro";
 import Tag from "../components/Tag.astro";
-import { gameUrl, getFeaturedGames, getGames } from "../lib/games";
+import { gameUrl, getFeaturedGames, getGames, getListedGames } from "../lib/games";
 import { getPosts, getPostsForGame, postUrl } from "../lib/blog";
 import { byDateDesc, formatMonthYear } from "../lib/format";
 import { CONTACT_LINKS, HOME, ROUTES, SITE } from "../config/site";
 
 const games = await getGames();
+const listedGames = await getListedGames();
 const posts = await getPosts();
 const featuredAssets = (await getCollection("assets")).filter((asset) => asset.data.featured).sort(byDateDesc);
 
@@ -126,7 +127,7 @@ const introLinks = CONTACT_LINKS.filter((link) => link.intro);
   </ul>
 
   <div class="mt-12 space-y-14">
-    <GameGrid title="More games" games={moreGames} link={{ href: ROUTES.games, label: `See all ${games.length} games` }} />
+    <GameGrid title="More games" games={moreGames} link={{ href: ROUTES.games, label: `See all ${listedGames.length} games` }} />
 
     <PostGrid
       title="Recent articles"

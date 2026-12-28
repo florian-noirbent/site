@@ -79,3 +79,6 @@ configured links. To add a new kind of link, add it to `LINK_KINDS`.
 The sections of `/games` are defined by `GAME_GROUPS` in `src/lib/games.ts`. A
 game lands in the first group that matches it; the last group collects the rest.
 Set `featured: true` on a game to show it in the home page's "Featured Games".
+
+Set `unlisted: true` on a game to leave it out of `/games` while keeping its page
+online; remove the line to list it again.

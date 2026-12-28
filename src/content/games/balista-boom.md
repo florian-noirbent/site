@@ -14,6 +14,7 @@ releaseNote: iOS/Android release (PGYER archive).
 accessUrl: https://www.pgyer.com/ipa/ipa/fr.supremapp.balistaboom
 accessLabel: Access game archive
 supremapp: true
+unlisted: true
 ---
 
 ## Overview

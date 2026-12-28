@@ -48,7 +48,9 @@ const games = defineCollection({
     accessLabel: z.string().optional(),
     highlighted: z.boolean().default(false),
     featured: z.boolean().default(false),
-    supremapp: z.boolean().default(false)
+    supremapp: z.boolean().default(false),
+    /** Keeps the page online but leaves the game out of the games list. */
+    unlisted: z.boolean().default(false)
   })
 });
 

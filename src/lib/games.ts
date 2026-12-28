@@ -26,6 +26,9 @@ export const gameUrl = (game: Game) => `${ROUTES.games}/${game.slug}`;
 
 export const getGames = async () => (await getCollection("games")).sort(byDateDesc);
 
+/** Games shown on the games page: all but those flagged `unlisted`, which keep their own page. */
+export const getListedGames = async () => (await getGames()).filter((game) => !game.data.unlisted);
+
 export const getFeaturedGames = async () => (await getGames()).filter((game) => game.data.featured);
 
 export const groupGames = (games: Game[]): GameGroup[] => {
