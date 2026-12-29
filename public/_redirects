@@ -1,3 +1,8 @@
-# Trailing-slash forms, which the redirects in astro.config.mjs do not cover on Cloudflare.
+# Real redirects on Cloudflare. astro.config.mjs lists the same ones for local
+# development; keep both in step, with and without the trailing slash here.
+/contact /about#contact 301
+/contact/ /about#contact 301
+/games/set /games/karioka 301
 /games/set/ /games/karioka/ 301
+/games/rabbit-jump /games/jumper 301
 /games/rabbit-jump/ /games/jumper/ 301
