@@ -1,17 +1,71 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Prose from "../components/Prose.astro";
+import { CONTACT_LINKS, SITE } from "../config/site";
+
+/** Must match the developer name shown on Google Play and the App Store. */
+const publisher = SITE.name;
+const email = CONTACT_LINKS.find((link) => link.label === "Email")!;
+
+/** Change this whenever the policy below changes. */
+const updated = { iso: "2026-12-29", text: "29 December 2026" };
+
+/** Mobile games this policy covers by name. Add each new game before it is released. */
+const mobileGames = ["Hop Boy"];
 ---
 
-<BaseLayout title="Privacy | Florian Noirbent" description="Privacy notice for florian-noirbent.nofl.uk.">
+<BaseLayout
+  title="Privacy | Florian Noirbent"
+  description="Privacy policy for the mobile games published by Florian Noirbent, and privacy notice for florian-noirbent.nofl.uk."
+>
   <section class="max-w-3xl">
     <h1 class="text-3xl font-extrabold sm:text-4xl">Privacy</h1>
     <p class="mt-4 text-slate-700 dark:text-slate-300">
-      This site is intentionally minimal and privacy-first.
+      The privacy policy for my mobile games, followed by the notice for <a class="text-cyan-700 hover:underline dark:text-cyan-300" href="#website">this website</a>.
+    </p>
+    <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">
+      Last updated: <time datetime={updated.iso}>{updated.text}</time>
     </p>
   </section>
 
-  <section class="surface mt-8 max-w-3xl">
-    <ul class="list-disc space-y-3 pl-5 text-sm text-slate-700 dark:text-slate-300">
+  <section id="games" class="mt-8 max-w-3xl scroll-mt-6">
+    <Prose>
+      <h2>Mobile games</h2>
+      <p>
+        This policy covers every mobile game published by <strong>{publisher}</strong>, including {mobileGames.join(", ")}. Contact: <a href={email.href}>{email.text}</a>.
+      </p>
+
+      <h3>Your game data</h3>
+      <p>
+        Scores, items and settings stay on your device. There are no accounts, and I do not receive this data.
+      </p>
+
+      <h3>Ads</h3>
+      <p>
+        Ads are provided by Google AdMob, which collects your IP address, device and advertising identifiers, ad interactions and diagnostics to show and measure ads and prevent fraud. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses this data</a>.
+      </p>
+      <p>
+        In the EEA, the UK and Switzerland, the game asks for your consent before showing ads. You can change your choice at any time in the game's settings.
+      </p>
+
+      <h3>Purchases</h3>
+      <p>
+        Payments are handled by Google Play or the App Store. I never see your payment details.
+      </p>
+
+      <h3>Your rights</h3>
+      <p>
+        You can ask to access, correct or delete any data I hold about you, such as emails you sent me, by writing to the address above. You can also complain to your data protection authority, in France the <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>.
+      </p>
+    </Prose>
+  </section>
+
+  <section id="website" class="surface mt-8 max-w-3xl scroll-mt-6">
+    <h2 class="text-2xl font-bold">This website</h2>
+    <p class="mt-3 text-slate-700 dark:text-slate-300">
+      This site is intentionally minimal and privacy-first.
+    </p>
+    <ul class="mt-4 list-disc space-y-3 pl-5 text-sm text-slate-700 dark:text-slate-300">
       <li>No tracking or analytics are enabled by default.</li>
       <li>Theme preference is stored in <code>localStorage</code> on your device.</li>
       <li>Any data you share is through the email you choose to send.</li>
