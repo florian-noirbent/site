@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers settings. Without this file, builds of branches other
+  // than master fail: `wrangler versions upload` cannot find what to deploy.
+  "name": "site",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}
